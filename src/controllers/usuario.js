@@ -50,5 +50,5 @@ module.exports = {
     read,
     create,
     update,
-    del
+    del,
 };

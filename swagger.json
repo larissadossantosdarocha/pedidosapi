@@ -5,9 +5,9 @@
         "version": "1.0.0",
         "description": "Documentação da API Pedidos<br>Criada para aulas de criação de API<br>Tecnologias: (Node + Prisma + MySQL[MariaDB])",
         "contact": {
-            "name": "Professor Wellington",
-            "email": "wellifabio@gmail.com",
-            "url": "https://github.com/wellifabio"
+            "name": "Aluna Larissa",
+            "email": "larissadossantosdarocha4@gmail.com",
+            "url": "https://github.com/larissadossantosdarocha"
         }
     },
     "servers": [
